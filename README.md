@@ -4,9 +4,6 @@ Welcome to the **House Price Predictor** project! This is a real-world, end-to-e
 
 You'll start from raw data and move through data preprocessing, feature engineering, experimentation, model tracking with MLflow, and optionally using Jupyter for exploration – all while applying industry-grade tooling.
 
-> 🚀 **Want to master MLOps from scratch?**  
-Check out the [MLOps Bootcamp at School of DevOps](https://schoolofdevops.com) to level up your skills.
-
 ---
 
 ## 📦 Project Structure
@@ -43,24 +40,14 @@ To begin, ensure the following tools are installed on your system:
 
 ## 🚀 Preparing Your Environment
 
-1. **Fork this repo** on GitHub.
-
-2. **Clone your forked copy:**
-
-   ```bash
-   # Replace xxxxxx with your GitHub username or org
-   git clone https://github.com/xxxxxx/house-price-predictor.git
-   cd house-price-predictor
-   ```
-
-3. **Setup Python Virtual Environment using UV:**
+1. **Setup Python Virtual Environment using UV:**
 
    ```bash
    uv venv --python python3.11
    source .venv/bin/activate
    ```
 
-4. **Install dependencies:**
+2. **Install dependencies:**
 
    ```bash
    uv pip install -r requirements.txt
